@@ -1,6 +1,6 @@
 # Privacy Policy — Bambolino: Kids Learning Games
 
-**Effective date:** 26 November 2026
+**Effective date:** 25 December 2026
 **App:** Bambolino: Kids Learning Games (Android package / iOS bundle ID: `com.bambolino.app`)
 **Contact:** farid.ahmadov.93@gmail.com
 
@@ -37,6 +37,8 @@ Deleting a child's profile in the parent area, or deleting the app, removes this
 **Crash reports (Firebase Crashlytics, by Google).** If the app crashes or a serious error happens, a technical report is sent: app version, device model, operating system version, the error and a random installation identifier. It contains no information about the child and no advertising identifiers. We use it only to fix bugs. Reports are kept by Google for up to 90 days.
 
 **App settings (Firebase Remote Config, by Google).** The app may download small settings from Google's servers (for example, seasonal decorations for holidays). This request uses a random installation identifier and contains no information about the child.
+
+**Narrator voices.** The narrator's voice for the chosen language may be downloaded once from our file storage (Cloudflare). It is a plain file download: no name, identifier or information about the child is sent. As with any internet connection, Cloudflare technically processes the device's IP address to deliver the file.
 
 **Speech practice.** Some speaking games use the device's built-in speech recognition (provided by Apple or Google) after the parent allows microphone access. Bambolino does not record, store or send any audio. The system service may process the speech under Apple's or Google's own privacy terms. The microphone is used only while such a game is open.
 
@@ -81,7 +83,7 @@ Questions or requests: **farid.ahmadov.93@gmail.com**
 
 # Политика конфиденциальности — Bambolino: Kids Learning Games
 
-**Дата вступления в силу:** 26 ноября 2026
+**Дата вступления в силу:** 25 декабря 2026
 **Приложение:** Bambolino: Kids Learning Games (Android / iOS: `com.bambolino.app`)
 **Контакты:** farid.ahmadov.93@gmail.com
 
@@ -114,6 +116,8 @@ Bambolino — развивающее приложение для детей 2–
 **Отчёты о сбоях (Firebase Crashlytics, Google).** При сбое или серьёзной ошибке отправляется технический отчёт: версия приложения, модель устройства, версия системы, описание ошибки и случайный идентификатор установки. В нём нет данных о ребёнке и рекламных идентификаторов. Мы используем его только для исправления ошибок. Google хранит отчёты до 90 дней.
 
 **Настройки приложения (Firebase Remote Config, Google).** Приложение может загружать небольшие настройки с серверов Google (например, праздничное оформление). Запрос содержит только случайный идентификатор установки и не содержит данных о ребёнке.
+
+**Голос рассказчика.** Голос для выбранного языка может один раз загружаться из нашего файлового хранилища (Cloudflare). Это обычная загрузка файла: имя, идентификаторы и сведения о ребёнке не передаются. Как при любом подключении к интернету, Cloudflare технически обрабатывает IP-адрес устройства, чтобы доставить файл.
 
 **Речевые игры.** Некоторые игры используют встроенное распознавание речи устройства (Apple или Google) после того, как родитель разрешит доступ к микрофону. Bambolino не записывает, не хранит и не отправляет звук. Системная служба может обрабатывать речь по правилам Apple или Google. Микрофон используется только пока открыта такая игра.
 
