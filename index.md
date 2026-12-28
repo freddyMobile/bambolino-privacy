@@ -1,12 +1,12 @@
 # Privacy Policy — Bambolino: Kids Learning Games
 
-**Effective date:** 25 December 2026
+**Effective date:** 28 December 2026
 **App:** Bambolino: Kids Learning Games (Android package / iOS bundle ID: `com.bambolino.app`)
 **Contact:** farid.ahmadov.93@gmail.com
 
 Bambolino is an educational app for children aged 2–8: games, lessons, animated tales and a parent area. We built it to collect as little as possible. This policy explains what the app does with information, in plain words.
 
-*Русская версия — ниже.*
+*Русская версия — ниже. Deutsche Version — ganz unten.*
 
 ---
 
@@ -16,7 +16,7 @@ Bambolino is an educational app for children aged 2–8: games, lessons, animate
 - There are **no accounts** and no sign-in.
 - There is **no advertising** and **no analytics or tracking**.
 - A child's progress is saved **only on the device**.
-- If the app crashes, an **anonymous technical report** is sent so we can fix the problem.
+- On Android, if the app crashes, an **anonymous technical report** is sent so we can fix the problem.
 
 ## 2. Information stored only on the device
 
@@ -34,9 +34,9 @@ Deleting a child's profile in the parent area, or deleting the app, removes this
 
 ## 3. Information that leaves the device
 
-**Crash reports (Firebase Crashlytics, by Google).** If the app crashes or a serious error happens, a technical report is sent: app version, device model, operating system version, the error and a random installation identifier. It contains no information about the child and no advertising identifiers. We use it only to fix bugs. Reports are kept by Google for up to 90 days.
+**Crash reports (Firebase Crashlytics, by Google). Android only.** If the app crashes or a serious error happens, a technical report is sent: app version, device model, operating system version, the error and a random installation identifier. It contains no information about the child and no advertising identifiers. We use it only to fix bugs. Reports are kept by Google for up to 90 days.
 
-**App settings (Firebase Remote Config, by Google).** The app may download small settings from Google's servers (for example, seasonal decorations for holidays). This request uses a random installation identifier and contains no information about the child.
+**App settings (Firebase Remote Config, by Google). Android only.** The app may download small settings from Google's servers (for example, seasonal decorations for holidays). This request uses a random installation identifier and contains no information about the child.
 
 **Narrator voices.** The narrator's voice for the chosen language may be downloaded once from our file storage (Cloudflare). It is a plain file download: no name, identifier or information about the child is sent. As with any internet connection, Cloudflare technically processes the device's IP address to deliver the file.
 
@@ -83,7 +83,7 @@ Questions or requests: **farid.ahmadov.93@gmail.com**
 
 # Политика конфиденциальности — Bambolino: Kids Learning Games
 
-**Дата вступления в силу:** 25 декабря 2026
+**Дата вступления в силу:** 28 декабря 2026
 **Приложение:** Bambolino: Kids Learning Games (Android / iOS: `com.bambolino.app`)
 **Контакты:** farid.ahmadov.93@gmail.com
 
@@ -95,7 +95,7 @@ Bambolino — развивающее приложение для детей 2–
 - **Нет аккаунтов** и входа.
 - **Нет рекламы**, **нет аналитики и отслеживания**.
 - Прогресс ребёнка хранится **только на устройстве**.
-- При сбое приложения отправляется **анонимный технический отчёт**, чтобы мы могли исправить ошибку.
+- На Android при сбое приложения отправляется **анонимный технический отчёт**, чтобы мы могли исправить ошибку.
 
 ## 2. Что хранится только на устройстве
 
@@ -113,9 +113,9 @@ Bambolino — развивающее приложение для детей 2–
 
 ## 3. Что покидает устройство
 
-**Отчёты о сбоях (Firebase Crashlytics, Google).** При сбое или серьёзной ошибке отправляется технический отчёт: версия приложения, модель устройства, версия системы, описание ошибки и случайный идентификатор установки. В нём нет данных о ребёнке и рекламных идентификаторов. Мы используем его только для исправления ошибок. Google хранит отчёты до 90 дней.
+**Отчёты о сбоях (Firebase Crashlytics, Google). Только на Android.** При сбое или серьёзной ошибке отправляется технический отчёт: версия приложения, модель устройства, версия системы, описание ошибки и случайный идентификатор установки. В нём нет данных о ребёнке и рекламных идентификаторов. Мы используем его только для исправления ошибок. Google хранит отчёты до 90 дней.
 
-**Настройки приложения (Firebase Remote Config, Google).** Приложение может загружать небольшие настройки с серверов Google (например, праздничное оформление). Запрос содержит только случайный идентификатор установки и не содержит данных о ребёнке.
+**Настройки приложения (Firebase Remote Config, Google). Только на Android.** Приложение может загружать небольшие настройки с серверов Google (например, праздничное оформление). Запрос содержит только случайный идентификатор установки и не содержит данных о ребёнке.
 
 **Голос рассказчика.** Голос для выбранного языка может один раз загружаться из нашего файлового хранилища (Cloudflare). Это обычная загрузка файла: имя, идентификаторы и сведения о ребёнке не передаются. Как при любом подключении к интернету, Cloudflare технически обрабатывает IP-адрес устройства, чтобы доставить файл.
 
@@ -156,3 +156,82 @@ Bambolino создан для детей. Мы сознательно не со�
 ## 11. Контакты
 
 Вопросы и запросы: **farid.ahmadov.93@gmail.com**
+
+---
+---
+
+# Datenschutzerklärung — Bambolino: Kids Learning Games
+
+**Gültig ab:** 28. Dezember 2026
+**App:** Bambolino: Kids Learning Games (Android-Paket / iOS-Bundle-ID: `com.bambolino.app`)
+**Kontakt:** farid.ahmadov.93@gmail.com
+
+Bambolino ist eine Lern-App für Kinder von 2 bis 8 Jahren: Spiele, Lektionen, animierte Märchen und ein Elternbereich. Wir haben sie so gebaut, dass sie so wenig wie möglich erfasst. Diese Erklärung beschreibt in einfachen Worten, was die App mit Informationen macht.
+
+## 1. Kurz gesagt
+
+- Wir erfassen **keine** Namen, Fotos, Sprachaufnahmen, Standorte, Kontakte oder Werbe-IDs von Kindern.
+- Es gibt **keine Konten** und keine Anmeldung.
+- Es gibt **keine Werbung** und **keine Analyse oder Nachverfolgung**.
+- Der Fortschritt des Kindes wird **nur auf dem Gerät** gespeichert.
+- Unter Android wird bei einem Absturz ein **anonymer technischer Bericht** gesendet, damit wir den Fehler beheben können.
+
+## 2. Informationen, die nur auf dem Gerät gespeichert werden
+
+Folgendes wird auf dem Smartphone oder Tablet gespeichert und nie an uns gesendet:
+
+- der in der App gewählte Spitzname und Avatar des Kindes sowie die Altersgruppe;
+- Spielfortschritt, Sterne, Belohnungen, Bambos Kleidung und Garten;
+- die tägliche Nutzungszeit und das Tageslimit;
+- App-Einstellungen (Sprache, Töne, Untertitel, Sprechtempo);
+- die Eltern-PIN. Sie wird nur als gesalzener Einweg-Hash gespeichert, nie im Klartext.
+
+Wenn Sie ein Kinderprofil im Elternbereich oder die App löschen, werden diese Informationen vom Gerät entfernt.
+
+**Geräte-Backups.** Wie bei den meisten Apps können diese Informationen im Backup des Geräts (Apple iCloud oder Google-Backup) enthalten sein, wenn die Eltern Backups aktiviert haben. Diese Backups gehören zum Apple- oder Google-Konto der Eltern und unterliegen den Datenschutzbestimmungen von Apple oder Google. Wir haben keinen Zugriff darauf.
+
+## 3. Informationen, die das Gerät verlassen
+
+**Absturzberichte (Firebase Crashlytics von Google). Nur Android.** Bei einem Absturz oder schweren Fehler wird ein technischer Bericht gesendet: App-Version, Gerätemodell, Betriebssystemversion, der Fehler und eine zufällige Installationskennung. Er enthält keine Informationen über das Kind und keine Werbe-IDs. Wir nutzen ihn nur zur Fehlerbehebung. Google bewahrt die Berichte bis zu 90 Tage auf.
+
+**App-Einstellungen (Firebase Remote Config von Google). Nur Android.** Die App kann kleine Einstellungen von Google-Servern laden (zum Beispiel saisonale Dekoration an Feiertagen). Diese Anfrage verwendet eine zufällige Installationskennung und enthält keine Informationen über das Kind.
+
+**Erzählerstimmen.** Die Erzählerstimme der gewählten Sprache kann einmalig von unserem Dateispeicher (Cloudflare) heruntergeladen werden. Es ist ein reiner Datei-Download: Es werden weder Name noch Kennung noch Informationen über das Kind gesendet. Wie bei jeder Internetverbindung verarbeitet Cloudflare technisch die IP-Adresse des Geräts, um die Datei zu liefern.
+
+**Sprechübungen.** Einige Sprechspiele nutzen die eingebaute Spracherkennung des Geräts (von Apple oder Google), nachdem die Eltern den Mikrofonzugriff erlaubt haben. Bambolino nimmt keinen Ton auf, speichert und sendet keinen. Der Systemdienst kann die Sprache nach den Datenschutzbestimmungen von Apple oder Google verarbeiten. Das Mikrofon wird nur genutzt, während ein solches Spiel geöffnet ist.
+
+Wir **verkaufen, vermieten oder teilen keine** Informationen mit Dritten, weder für Werbung noch für andere Zwecke.
+
+## 4. Benachrichtigungen
+
+Freundliche Erinnerungen (zum Beispiel „Bambo hat Hunger“, „Am Baum sind Früchte reif“, „Die Zaubertruhe ist bereit“) werden **auf dem Gerät selbst** erstellt und geplant. Sie werden nicht von einem Server gesendet. Sie erscheinen nur zwischen 09:30 und 20:30 Uhr. Eltern können sie im Elternbereich oder in den Geräteeinstellungen ausschalten.
+
+## 5. Käufe
+
+Alle Inhalte sind derzeit kostenlos. Falls künftig optionale Abonnements angeboten werden, wickelt ausschließlich der App Store oder Google Play die Zahlung ab. Wir sehen nie Karten- oder Zahlungsdaten. Kaufbildschirme sind nur hinter der Elternprüfung erreichbar. Diese Erklärung wird aktualisiert, bevor ein Abonnement angeboten wird.
+
+## 6. Der Elternbereich
+
+Der Elternbereich (Einstellungen, Bildschirmzeit, Fortschritt, Käufe, Links aus der App heraus) ist durch eine Elternprüfung geschützt: eine in Worten geschriebene Multiplikationsaufgabe oder eine optionale Eltern-PIN. Kindern werden keine Links zu Websites oder sozialen Netzwerken gezeigt.
+
+## 7. Datenschutz für Kinder (COPPA und DSGVO)
+
+Bambolino ist für Kinder gemacht. Wir erfassen nicht wissentlich personenbezogene Daten von Kindern, und die App fragt Kinder nicht danach. Die App erfüllt die Anforderungen des US-amerikanischen Children's Online Privacy Protection Act (COPPA), der EU-Datenschutz-Grundverordnung (DSGVO) einschließlich ihrer Regeln für Kinder, der Richtlinien der Kinder-Kategorie im Apple App Store und der Familienrichtlinien von Google Play.
+
+Wenn Sie glauben, dass ein Kind uns auf irgendeine Weise personenbezogene Daten übermittelt hat, kontaktieren Sie uns, und wir löschen sie.
+
+## 8. Ihre Rechte
+
+Da wir keine personenbezogenen Daten über Sie oder Ihr Kind besitzen, gibt es in der Regel nichts, das wir herausgeben, berichtigen oder löschen könnten: Alles befindet sich auf Ihrem Gerät und unter Ihrer Kontrolle. Sie können uns trotzdem mit jeder Frage oder Bitte kontaktieren, und wir antworten innerhalb von 30 Tagen.
+
+## 9. Sicherheit
+
+Informationen auf dem Gerät werden durch die Sicherheitsfunktionen des Geräts geschützt. Netzwerkverbindungen sind verschlüsselt (HTTPS). Die Eltern-PIN wird nie im Klartext gespeichert.
+
+## 10. Änderungen dieser Erklärung
+
+Wenn sich diese Erklärung ändert (zum Beispiel vor der Einführung von Abonnements), aktualisieren wir diese Seite und das oben genannte Datum. Wichtige Änderungen werden auch im Elternbereich der App angezeigt.
+
+## 11. Kontakt
+
+Fragen oder Anliegen: **farid.ahmadov.93@gmail.com**
