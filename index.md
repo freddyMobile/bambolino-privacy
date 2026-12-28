@@ -15,10 +15,10 @@ Bambolino is an educational app for children aged 2–8: games, lessons, animate
 - We do **not** collect children's names, photos, voice recordings, location, contacts or advertising identifiers.
 - There are **no accounts** and no sign-in.
 - There is **no advertising** and **no analytics or tracking**.
-- A child's progress is saved **only on the device**.
+- A child's progress is saved **on the device**. On iPhone and iPad a copy is also kept in the parent's own **iCloud**. We never receive it.
 - On Android, if the app crashes, an **anonymous technical report** is sent so we can fix the problem.
 
-## 2. Information stored only on the device
+## 2. Information stored on the device
 
 The following is saved on the phone or tablet and is never sent to us:
 
@@ -29,6 +29,8 @@ The following is saved on the phone or tablet and is never sent to us:
 - the parent PIN. It is stored only as a salted one-way hash, never as typed.
 
 Deleting a child's profile in the parent area, or deleting the app, removes this information from the device.
+
+**iCloud copy (iPhone and iPad only).** So that progress is not lost when the app is reinstalled, the app keeps a copy of the children's profiles (nickname, avatar, age group, progress) and the app settings (including the one-way hash of the parent PIN) in the parent's own iCloud storage, when iCloud is available on the device. It is handled by Apple under Apple's privacy terms. We have no access to it. Deleting the app does not delete this copy; the parent can manage it in the device's iCloud settings.
 
 **Device backups.** Like most apps, this information may be included in the device's own backup (Apple iCloud or Google backup) if the parent has turned backups on. Those backups belong to the parent's Apple or Google account and are handled under Apple's or Google's privacy terms. We cannot access them.
 
@@ -64,7 +66,7 @@ If you believe a child has somehow provided personal information to us, contact 
 
 ## 8. Your rights
 
-Because we do not hold personal information about you or your child, there is usually nothing for us to access, correct or delete: everything is on your device and you control it. You may still contact us with any question or request, and we will answer within 30 days.
+Because we do not hold personal information about you or your child, there is usually nothing for us to access, correct or delete: everything is on your device (and in your own iCloud or backup) and you control it. You may still contact us with any question or request, and we will answer within 30 days.
 
 ## 9. Security
 
@@ -94,10 +96,10 @@ Bambolino — развивающее приложение для детей 2–
 - Мы **не** собираем имена детей, фото, записи голоса, геолокацию, контакты и рекламные идентификаторы.
 - **Нет аккаунтов** и входа.
 - **Нет рекламы**, **нет аналитики и отслеживания**.
-- Прогресс ребёнка хранится **только на устройстве**.
+- Прогресс ребёнка хранится **на устройстве**. На iPhone и iPad копия также хранится в **iCloud** самого родителя. Мы её не получаем.
 - На Android при сбое приложения отправляется **анонимный технический отчёт**, чтобы мы могли исправить ошибку.
 
-## 2. Что хранится только на устройстве
+## 2. Что хранится на устройстве
 
 Следующие данные сохраняются на телефоне или планшете и никогда нам не отправляются:
 
@@ -108,6 +110,8 @@ Bambolino — развивающее приложение для детей 2–
 - PIN-код родителя. Он хранится только в виде необратимого хэша, а не в исходном виде.
 
 Удаление профиля ребёнка в родительском разделе или удаление приложения удаляет эти данные с устройства.
+
+**Копия в iCloud (только iPhone и iPad).** Чтобы прогресс не терялся при переустановке, приложение хранит копию профилей детей (никнейм, аватар, возрастная группа, прогресс) и настроек (включая необратимый хэш PIN-кода родителя) в собственном хранилище iCloud родителя, если iCloud доступен на устройстве. Она обрабатывается Apple по правилам Apple. У нас нет к ней доступа. Удаление приложения эту копию не удаляет; родитель может управлять ею в настройках iCloud на устройстве.
 
 **Резервные копии.** Эти данные могут попадать в резервную копию устройства (Apple iCloud или Google), если родитель её включил. Такие копии принадлежат аккаунту Apple или Google родителя и обрабатываются по правилам Apple или Google. У нас нет к ним доступа.
 
@@ -143,7 +147,7 @@ Bambolino создан для детей. Мы сознательно не со�
 
 ## 8. Ваши права
 
-Мы не храним личные данные о вас или вашем ребёнке, поэтому обычно нам нечего предоставлять, исправлять или удалять: всё находится на вашем устройстве и под вашим контролем. Вы всё равно можете написать нам с любым вопросом или запросом, мы ответим в течение 30 дней.
+Мы не храним личные данные о вас или вашем ребёнке, поэтому обычно нам нечего предоставлять, исправлять или удалять: всё находится на вашем устройстве (а также в вашем iCloud или резервной копии) и под вашим контролем. Вы всё равно можете написать нам с любым вопросом или запросом, мы ответим в течение 30 дней.
 
 ## 9. Безопасность
 
@@ -173,10 +177,10 @@ Bambolino ist eine Lern-App für Kinder von 2 bis 8 Jahren: Spiele, Lektionen, a
 - Wir erfassen **keine** Namen, Fotos, Sprachaufnahmen, Standorte, Kontakte oder Werbe-IDs von Kindern.
 - Es gibt **keine Konten** und keine Anmeldung.
 - Es gibt **keine Werbung** und **keine Analyse oder Nachverfolgung**.
-- Der Fortschritt des Kindes wird **nur auf dem Gerät** gespeichert.
+- Der Fortschritt des Kindes wird **auf dem Gerät** gespeichert. Auf iPhone und iPad liegt zusätzlich eine Kopie in der eigenen **iCloud** der Eltern. Wir erhalten sie nie.
 - Unter Android wird bei einem Absturz ein **anonymer technischer Bericht** gesendet, damit wir den Fehler beheben können.
 
-## 2. Informationen, die nur auf dem Gerät gespeichert werden
+## 2. Informationen, die auf dem Gerät gespeichert werden
 
 Folgendes wird auf dem Smartphone oder Tablet gespeichert und nie an uns gesendet:
 
@@ -187,6 +191,8 @@ Folgendes wird auf dem Smartphone oder Tablet gespeichert und nie an uns gesende
 - die Eltern-PIN. Sie wird nur als gesalzener Einweg-Hash gespeichert, nie im Klartext.
 
 Wenn Sie ein Kinderprofil im Elternbereich oder die App löschen, werden diese Informationen vom Gerät entfernt.
+
+**iCloud-Kopie (nur iPhone und iPad).** Damit der Fortschritt bei einer Neuinstallation nicht verloren geht, speichert die App eine Kopie der Kinderprofile (Spitzname, Avatar, Altersgruppe, Fortschritt) und der App-Einstellungen (einschließlich des Einweg-Hashs der Eltern-PIN) im eigenen iCloud-Speicher der Eltern, sofern iCloud auf dem Gerät verfügbar ist. Apple verarbeitet sie nach den Datenschutzbestimmungen von Apple. Wir haben keinen Zugriff darauf. Das Löschen der App löscht diese Kopie nicht; Eltern können sie in den iCloud-Einstellungen des Geräts verwalten.
 
 **Geräte-Backups.** Wie bei den meisten Apps können diese Informationen im Backup des Geräts (Apple iCloud oder Google-Backup) enthalten sein, wenn die Eltern Backups aktiviert haben. Diese Backups gehören zum Apple- oder Google-Konto der Eltern und unterliegen den Datenschutzbestimmungen von Apple oder Google. Wir haben keinen Zugriff darauf.
 
@@ -222,7 +228,7 @@ Wenn Sie glauben, dass ein Kind uns auf irgendeine Weise personenbezogene Daten 
 
 ## 8. Ihre Rechte
 
-Da wir keine personenbezogenen Daten über Sie oder Ihr Kind besitzen, gibt es in der Regel nichts, das wir herausgeben, berichtigen oder löschen könnten: Alles befindet sich auf Ihrem Gerät und unter Ihrer Kontrolle. Sie können uns trotzdem mit jeder Frage oder Bitte kontaktieren, und wir antworten innerhalb von 30 Tagen.
+Da wir keine personenbezogenen Daten über Sie oder Ihr Kind besitzen, gibt es in der Regel nichts, das wir herausgeben, berichtigen oder löschen könnten: Alles befindet sich auf Ihrem Gerät (sowie in Ihrer eigenen iCloud oder Ihrem Backup) und unter Ihrer Kontrolle. Sie können uns trotzdem mit jeder Frage oder Bitte kontaktieren, und wir antworten innerhalb von 30 Tagen.
 
 ## 9. Sicherheit
 
